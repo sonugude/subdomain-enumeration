@@ -1,0 +1,6 @@
+https://www.google.com
+https://images.google.com
+https://news.google.com
+https://video.google.com
+https://search.google.com
+https://store.google.com
